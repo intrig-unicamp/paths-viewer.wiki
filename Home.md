@@ -4,7 +4,7 @@ Ao lado, na sidebar, temos alguns dos tópicos elencados para essa Wiki, com inf
 
 ## Sobre
 
-Paths-Viewer, uma ferramenta de visualização de dados espaço-temporais, mostra a geolocalização de objetos no espaço em função do tempo. Essa ferramenta nos permite estudar padrões e analisar diferentes cenários, como traces de 5g georeferenciados.
+Paths-Viewer, uma ferramenta de visualização de dados espaço-temporais , mostra a geolocalização de objetos no espaço em função do tempo, podendo ser em tempo real ou pós-evento. Essa ferramenta nos permite estudar padrões e analisar diferentes cenários, como traces de 5g georeferenciados.
 
 ## Instalação
 
@@ -15,4 +15,5 @@ Existem 3 formas de instalar a ferramenta:
 
 ## Arquitetura
 
-Essa ferramenta foi desenvolvida usando linguagens como yarn v3, typescript, nextjs, firebase, google maps javascript api e python.
+Essa ferramenta foi desenvolvida usando plataformas e linguagens como yarn v3, typescript, nextjs, firebase, google maps javascript api e python.
+O sistema (interface web e servidor/API) foi desenvolvido em NextJS. Ambos os modos de operação compartilham uma visualização dos objetos sobre um mapa de terreno ou satélite com base no Maps JavaScript API. A ingestão de dados no modo em tempo real é feita com o uso do Cloud Firestore, que faz parte da plataforma Firebase e com uso de um código em Python.
