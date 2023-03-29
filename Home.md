@@ -15,9 +15,9 @@ Existem 3 formas de instalar a ferramenta:
 - Vercel: fazer uso do repositório e configurar as variáveis de ambiente.
 
 <div style="display: flex; justify-content: center;">
-  <img src="https://raw.githubusercontent.com/wiki/intrig-unicamp/paths-viewer/assets/pathsviewer-architecture-realtime.svg" alt="First SVG Figure" width="200">
+  <img src="https://raw.githubusercontent.com/wiki/intrig-unicamp/paths-viewer/assets/pathsviewer-architecture-post-events.svg" alt="First SVG Figure" width="200">
   <div style="width: 20px;"></div> <!-- Space between the figures -->
-  <img src="https://raw.githubusercontent.com/wiki/intrig-unicamp/paths-viewer/assets/pathsviewer-architecture-post-events.svg" alt="Second SVG Figure" width="200">
+  <img src="https://raw.githubusercontent.com/wiki/intrig-unicamp/paths-viewer/assets/pathsviewer-architecture-realtime.svg" alt="Second SVG Figure" width="200">
 </div>
 
 
