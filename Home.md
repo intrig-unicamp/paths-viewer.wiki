@@ -3,3 +3,5 @@
 Ao lado, na sidebar, temos alguns dos tópicos elencados para essa Wiki, com informações sobre o Paths-Viewer.
 
 ## Sobre
+
+Paths-Viewer, uma ferramenta de visualização de dados espaço-temporais,  mostram a localização de objetos no espaço em função do tempo.
