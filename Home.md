@@ -19,7 +19,7 @@ Essa ferramenta foi desenvolvida usando plataformas e linguagens como Yarn v3, T
 - NextJS: todo o sistema foi desenvolvido a partir dele (interface web e servidor/API).
 - Maps JavaScript API: visualização dos objetos sobre um mapa de terreno ou satélite.
 - Firebase: utilização do Cloud Firestore (parte do Firebase) para ingestão de dados em tempo real.
-- Python: usado para que a reprodução em tempo real funcione.
-- TypeScript: extensão do JavaScript que permite ???
+- Python: script desenvolvido para simular dispositivos distribuídos e enviar conjuntos de dados linha por linha. Dessa forma podemos usar a visualização em tempo real.
+- TypeScript: extensão do JavaScript que permite adicionar tipos. A ferramenta foi escrita a partir dela.
 - Yarn v3: gerenciamento de pacotes.
 
