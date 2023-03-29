@@ -15,5 +15,11 @@ Existem 3 formas de instalar a ferramenta:
 
 ## Arquitetura
 
-Essa ferramenta foi desenvolvida usando plataformas e linguagens como yarn v3, typescript, nextjs, firebase, google maps javascript api e python.
-O sistema (interface web e servidor/API) foi desenvolvido em NextJS. Ambos os modos de operação compartilham uma visualização dos objetos sobre um mapa de terreno ou satélite com base no Maps JavaScript API. A ingestão de dados no modo em tempo real é feita com o uso do Cloud Firestore, que faz parte da plataforma Firebase e com uso de um código em Python.
+Essa ferramenta foi desenvolvida usando plataformas e linguagens como Yarn v3, TypeScript, NextJS, Firebase, Google Maps JavaScript API e Python.
+- NextJS: todo o sistema foi desenvolvido a partir dele (interface web e servidor/API).
+- Maps JavaScript API: visualização dos objetos sobre um mapa de terreno ou satélite.
+- Firebase: utilização do Cloud Firestore (parte do Firebase) para ingestão de dados em tempo real.
+- Python: usado para que a reprodução em tempo real funcione.
+- TypeScript: extensão do JavaScript que permite ???
+- Yarn v3: gerenciamento de pacotes.
+
