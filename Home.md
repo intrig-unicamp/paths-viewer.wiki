@@ -19,8 +19,7 @@ Existem 3 formas de instalar a ferramenta:
 
 <p float="left">
   <img src="https://raw.githubusercontent.com/wiki/intrig-unicamp/paths-viewer/assets/pathsviewer-architecture-post-events.svg" width="100" />
-  <img src=(https://raw.githubusercontent.com/wiki/intrig-unicamp/paths-viewer/assets/pathsviewer-architecture-realtime.svg" width="100" /> 
-  <img src="/img3.png" width="100" />
+  <img src="https://raw.githubusercontent.com/wiki/intrig-unicamp/paths-viewer/assets/pathsviewer-architecture-realtime.svg" width="100" /> 
 </p>
 
 Essa ferramenta foi desenvolvida usando plataformas e linguagens como Yarn v3, TypeScript, NextJS, Firebase, Google Maps JavaScript API e Python.
