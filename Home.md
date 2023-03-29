@@ -14,12 +14,14 @@ Existem 3 formas de instalar a ferramenta:
 - Docker: 
 - Vercel: fazer uso do repositório e configurar as variáveis de ambiente.
 
-<div style="display: flex; justify-content: center;">
-  <img src="https://raw.githubusercontent.com/wiki/intrig-unicamp/paths-viewer/assets/pathsviewer-architecture-post-events.svg" alt="First SVG Figure" width="200">
-  <div style="width: 20px;"></div> <!-- Space between the figures -->
-  <img src="https://raw.githubusercontent.com/wiki/intrig-unicamp/paths-viewer/assets/pathsviewer-architecture-realtime.svg" alt="Second SVG Figure" width="200">
-</div>
 
+## Arquitetura
+
+<p float="left">
+  <img src="(https://raw.githubusercontent.com/wiki/intrig-unicamp/paths-viewer/assets/pathsviewer-architecture-post-events.svg)" width="100" />
+  <img src="(https://raw.githubusercontent.com/wiki/intrig-unicamp/paths-viewer/assets/pathsviewer-architecture-realtime.svg)" width="100" /> 
+  <img src="/img3.png" width="100" />
+</p>
 
 Essa ferramenta foi desenvolvida usando plataformas e linguagens como Yarn v3, TypeScript, NextJS, Firebase, Google Maps JavaScript API e Python.
 - NextJS: todo o sistema foi desenvolvido a partir dele (interface web e servidor/API).
