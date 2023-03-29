@@ -6,7 +6,6 @@ Ao lado, na sidebar, temos alguns dos tópicos elencados para essa Wiki, com inf
 
 Paths-Viewer, uma ferramenta de visualização de dados espaço-temporais , mostra a geolocalização de objetos no espaço em função do tempo, podendo ser em tempo real ou pós-evento. Essa ferramenta nos permite estudar padrões e analisar diferentes cenários, como traces de 5g georeferenciados.
 
-![](pathsviewer-architecture-post-events.svg)
 
 ## Instalação
 
@@ -16,6 +15,10 @@ Existem 3 formas de instalar a ferramenta:
 - Vercel: fazer uso do repositório e configurar as variáveis de ambiente.
 
 ## Arquitetura
+![](https://raw.githubusercontent.com/wiki/intrig-unicamp/paths-viewer/assets/pathsviewer-architecture-post-events.svg)
+![](https://raw.githubusercontent.com/wiki/intrig-unicamp/paths-viewer/assets/pathsviewer-architecture-realtime.svg)
+
+
 Essa ferramenta foi desenvolvida usando plataformas e linguagens como Yarn v3, TypeScript, NextJS, Firebase, Google Maps JavaScript API e Python.
 - NextJS: todo o sistema foi desenvolvido a partir dele (interface web e servidor/API).
 - Maps JavaScript API: visualização dos objetos sobre um mapa de terreno ou satélite.
