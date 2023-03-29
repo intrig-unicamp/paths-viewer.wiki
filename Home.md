@@ -17,7 +17,7 @@ Existem 3 formas de instalar a ferramenta:
 
 ## Arquitetura
 
-<p float="left">
+<p float="left" width = "20px">
   <img src="https://raw.githubusercontent.com/wiki/intrig-unicamp/paths-viewer/assets/pathsviewer-architecture-post-events.svg" width="250" />
   <img src="https://raw.githubusercontent.com/wiki/intrig-unicamp/paths-viewer/assets/pathsviewer-architecture-realtime.svg" width="400" /> 
 </p>
