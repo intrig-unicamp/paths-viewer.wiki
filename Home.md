@@ -14,11 +14,11 @@ Existem 3 formas de instalar a ferramenta:
 - Docker: 
 - Vercel: fazer uso do repositório e configurar as variáveis de ambiente.
 
-## Arquitetura
-### Pós-eventos
-![](https://raw.githubusercontent.com/wiki/intrig-unicamp/paths-viewer/assets/pathsviewer-architecture-post-events.svg)
-### Tempo Real
-![](https://raw.githubusercontent.com/wiki/intrig-unicamp/paths-viewer/assets/pathsviewer-architecture-realtime.svg)
+<div style="display: flex; justify-content: center;">
+  <img src="file:///path/to/first_figure.svg" alt="[First SVG Figure](https://raw.githubusercontent.com/wiki/intrig-unicamp/paths-viewer/assets/pathsviewer-architecture-post-events.svg)" width="200">
+  <div style="width: 20px;"></div> <!-- Space between the figures -->
+  <img src="file:///path/to/second_figure.svg" alt="[Second SVG Figure](https://raw.githubusercontent.com/wiki/intrig-unicamp/paths-viewer/assets/pathsviewer-architecture-realtime.svg)" width="200">
+</div>
 
 
 Essa ferramenta foi desenvolvida usando plataformas e linguagens como Yarn v3, TypeScript, NextJS, Firebase, Google Maps JavaScript API e Python.
