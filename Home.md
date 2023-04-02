@@ -1,32 +1,37 @@
-# Boas-vindas ao Paths-Viewer Wiki!
+# Wiki PathsViewer
 
-Ao lado, na sidebar, temos alguns dos tópicos elencados para essa Wiki, com informações sobre o Paths-Viewer.
+> 💡 _Utilize a barra lateral direita para navegar pelos guias dessa Wiki_
 
-## Sobre
+**PathsViewer** é uma ferramenta para visualização de dados espaço-temporais **em tempo real** ou **pós-eventos**. Essa ferramenta busca suprir a demanda por ferramentas de visualização de trajetórias de objetos, em vista do grande interesse em pesquisas nesse tipo de dado.
 
-Paths-Viewer, uma ferramenta de visualização de dados espaço-temporais , mostra a geolocalização de objetos no espaço em função do tempo, podendo ser em tempo real ou pós-evento. Essa ferramenta nos permite estudar padrões e analisar diferentes cenários, como traces de 5g georeferenciados.
-
-
-## Instalação
-
-Existem 3 formas de instalar a ferramenta:
-- Development Environment: instalar nvm, git e yarn no próprio terminal.
-- Docker: 
-- Vercel: fazer uso do repositório e configurar as variáveis de ambiente.
+É possível utilizar conjuntos de dados variados, com estruturas diversas, tais como _traces_ de 5G georeferenciados e trajetórias de veículos.
 
 
-## Arquitetura
 
-<p float="left">
-  <img src="https://raw.githubusercontent.com/wiki/intrig-unicamp/paths-viewer/assets/pathsviewer-architecture-post-events.svg" width="250" />
-  <img src="https://raw.githubusercontent.com/wiki/intrig-unicamp/paths-viewer/assets/pathsviewer-architecture-realtime.svg" width="412" /> 
-</p>
+# Scripts
 
-Essa ferramenta foi desenvolvida usando plataformas e linguagens como Yarn v3, TypeScript, NextJS, Firebase, Google Maps JavaScript API e Python.
-- NextJS: todo o sistema foi desenvolvido a partir dele (interface web e servidor/API).
-- Maps JavaScript API: visualização dos objetos sobre um mapa de terreno ou satélite.
-- Firebase: utilização do Cloud Firestore (parte do Firebase) para ingestão de dados em tempo real.
-- Python: script desenvolvido para simular dispositivos distribuídos e enviar conjuntos de dados linha por linha. Dessa forma podemos usar a visualização em tempo real.
-- TypeScript: extensão do JavaScript que permite adicionar tipos. A ferramenta foi escrita a partir dela.
-- Yarn v3: gerenciamento de pacotes.
+In the project directory, you can run:
 
+### `npm run dev`
+
+Runs the app in the development mode.\
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+
+The page will reload when you make changes.\
+You may also see any lint errors in the console.
+
+### `npm run build`
+
+Builds the app for production to the `build` folder.\
+It correctly bundles React in production mode and optimizes the build for the best performance.
+
+The build is minified and the filenames include the hashes.\
+Your app is ready to be deployed!
+
+### `npm run start`
+
+Serves the built folder.\
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+
+The page won't reload when you make changes.\
+Requires to run `npm run build` before.
