@@ -1,5 +1,3 @@
-# Wiki PathsViewer
-
 > 💡 _Utilize a barra lateral direita para navegar pelos guias dessa Wiki_
 
 **PathsViewer** é uma ferramenta para visualização de dados espaço-temporais **em tempo real** ou **pós-eventos**. Essa ferramenta busca suprir a demanda por ferramentas de visualização de trajetórias de objetos, em vista do grande interesse em pesquisas nesse tipo de dado.

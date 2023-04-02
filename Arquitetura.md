@@ -1,4 +1,3 @@
-## Arquitetura
 O **PathsViewer** foi desenvolvido em NextJS com TypeScript e utiliza o banco de dados Firebase. Está hospedado no serviço [Vercel](https://vercel.com/) no endereço [paths-viewer.vercel.app](https://paths-viewer.vercel.app/). Atualizações nesse repositório são automaticamente refletidas no Vercel dentro de alguns minutos.
 
 São suportados dois modos de operação:
