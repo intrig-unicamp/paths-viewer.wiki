@@ -1,34 +1,52 @@
-Esse guia apresenta três situações diferentes de instalação da ferramenta: instalação no ambiente de desenvolvimento local, em um container Docker e na plataforma Vercel.
+Esse guia apresenta a instalação da ferramenta no ambiente de desenvolvimento local.
 
-## Ambiente de desenvolvimento local: instalar nvm, git e yarn no próprio terminal.
-## Container Docker:
-## Vercel: fazer uso do repositório e configurar as variáveis de ambiente.
+<details>
+<summary><b>Ambiente de desenvolvimento local</b></summary>
 
+### 📋 Requisitos
+- [NodeJS v18.3.0 LTS / NPM v8.11](https://nodejs.org/pt-br/download/) (recomenda-se fortemente a utilização do [NVM](https://github.com/nvm-sh/nvm) para gerenciar facilmente as versões do NodeJS)
+- [Yarn](https://yarnpkg.com/getting-started/install)
+- Credenciais do Firebase (siga as instruções no guia de instalação abaixo para gerar as credenciais)
+
+### 🔧 Instalação
+- Clone o repositório
+```sh
+git clone https://github.com/intrig-unicamp/paths-viewer.git
+cd paths-viewer # entre na pasta onde foi feito o clone
+```
+
+- Configure as credenciais do Firebase de acordo com [esse guia](//github.com/intrig-unicamp/paths-viewer/wiki/Gerar-as-Credenciais-do-Firebase)
+
+- (se utilizar _NVM_): Configure a versão NodeJS correspondente
+```sh
+nvm install
+nvm use # necessário executar sempre que for iniciar o projeto
+```
+
+- Instale as dependências do projeto
+```sh
+yarn install
+```
+
+- Inicie o projeto no modo desenvolvedor
+```sh
+yarn dev
+```
+Por padrão, a interface deverá iniciar no endereço [http://localhost:3000](http://localhost:3000).
+
+</details>
 
 # Scripts
+- `yarn dev`\
+    Executa o projeto no modo de desenvolvimento. Abra o endereço [http://localhost:3000](http://localhost:3000) no navegador para usar o projeto localmente.
 
-In the project directory, you can run:
+    A página vai recarregar a medida que os arquivos do projeto forem atualizados.\
+    Eventuais erros e avisos de _linting_ são reportados no console.
 
-### `npm run dev`
+- `yarn build`\
+    Realiza o _bundle_ e otimização da aplicação para produção na pasta `build`.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- `yarn start`\
+    Serve a aplicação compilada na pasta `build` no endereço [http://localhost:3000](http://localhost:3000).
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-### `npm run start`
-
-Serves the built folder.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page won't reload when you make changes.\
-Requires to run `npm run build` before.
+    Mudanças no código não disparam atualizações no código compilado. É necessário executar `yarn build` com sucesso antes desse comando.
