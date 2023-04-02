@@ -1,4 +1,0 @@
-- [Home](./Home)
-- [Arquitetura](./Arquitetura)
-- [Instalação](./Instalação)
-- [Gerar as Credenciais do Firebase](./Gerar-as-Credenciais-do-Firebase)
